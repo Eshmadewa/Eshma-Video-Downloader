@@ -1,0 +1,13 @@
+﻿Windows 4.0.4 third-party components
+
+yt-dlp 2026.11.23 (official win_exe)
+https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23
+FFmpeg/FFprobe 9.1, Gyan release essentials, GPLv3 static Windows builds
+https://ffmpeg.org/download.html
+https://www.gyan.dev/ffmpeg/builds/
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+Deno 2.9.8 (MIT), official Windows x64 binary
+https://github.com/denoland/deno/releases/tag/v2.9.8
+
+SHA-256 provenance and dependency audit results are retained in the build verification directory.
+The diagnostic HTTPS plugin used while investigating an IP block is not included in the application.

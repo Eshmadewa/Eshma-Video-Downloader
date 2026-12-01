@@ -1,0 +1,127 @@
+﻿[
+    {
+        "name":  "production helper exists: Test-WritableDirectory",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "production helper exists: Save-DownloadSettings",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "production helper exists: Initialize-DownloadDirectory",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "production helper exists: Get-InstagramErrorMessage",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "existing Unicode folder is writable without leftover probe files",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "missing output folder is rejected and not silently created",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "a regular file is rejected as output directory",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "empty or invalid output paths are rejected",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "selected folder is persisted as valid UTF-8 JSON",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "a fresh Windows PowerShell process restores the chosen folder",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "unavailable saved folder falls back with notice and preserves preference",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "malformed settings do not crash initialization",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "settings write failure returns false without crashing the app",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "MP4 quality policy preserved: 0",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "MP4 quality policy preserved: 1",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "MP4 quality policy preserved: 2",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "MP4 quality policy preserved: 3",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "MP3 still requests audio extraction at original quality",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "bundled loader ignores external configs and plugin directories",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "Instagram gets a longer bounded timeout and finite retries",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "Instagram network policy does not alter other platforms or lookalike domains",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "Instagram timeout gets a clear localized network error without raw data",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "Instagram authorization gets a localized login explanation without raw data",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "Instagram rate limiting is distinct from a network timeout",
+        "passed":  true,
+        "detail":  ""
+    },
+    {
+        "name":  "unknown Instagram error still produces a safe useful message",
+        "passed":  true,
+        "detail":  ""
+    }
+]

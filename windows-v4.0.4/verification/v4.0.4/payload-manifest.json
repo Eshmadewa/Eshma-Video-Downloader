@@ -1,0 +1,82 @@
+[
+  {
+    "file": "Eshma Video Downloader.vbs",
+    "sha256": "9308f77f73e36682d6ab7143c2d3808770cd122896b7e82e570ca8e1ed1e6431"
+  },
+  {
+    "file": "Eshma.ico",
+    "sha256": "10cd77cb5ed15e286efcb4b93ad684f96bbc18a103ad99a0febd62014bdcf96e"
+  },
+  {
+    "file": "EshmaDownloader.ps1",
+    "sha256": "f88666f6fa429c4c4597247c2668ca1a809dca7b50bbfbc2d59ef7c438a776ff"
+  },
+  {
+    "file": "EshmaSpear.ico",
+    "sha256": "10cd77cb5ed15e286efcb4b93ad684f96bbc18a103ad99a0febd62014bdcf96e"
+  },
+  {
+    "file": "EshmaSpear.png",
+    "sha256": "b9115a2207f89e61b4c0de849c02dbb9b13e92dcb9d2e765614a3ae12601ea9a"
+  },
+  {
+    "file": "EshmaUI.xaml",
+    "sha256": "c6d2e6cf6c777f94753ce586c8efbee38afa368cfdc1a2f997df212615addb43"
+  },
+  {
+    "file": "EshmaVideoDownloader.exe",
+    "sha256": "51f3c2637ad8776dbd537a908bbdd6884ea021bec6da70ca2f396ef67eaf4191"
+  },
+  {
+    "file": "README.txt",
+    "sha256": "bd1914d29c3ffe7d7d9cefce03bffee197bdaaf2bb6cdbc22980c7b6471c93e1"
+  },
+  {
+    "file": "Uninstall_Eshma.ps1",
+    "sha256": "9be2cf47f680b49e80f0cef6c5112fe40957b185a76b4a14349288ffdbe7644d"
+  },
+  {
+    "file": "VERSION.txt",
+    "sha256": "97813d1d772f4cbaa8d9494f95bdd957ca62f1080c82f24eb578e5e8654ea763"
+  },
+  {
+    "file": "licenses\\COMPONENT-VERSIONS.txt",
+    "sha256": "1f30051e8d291d026ce4bbae0ed05386e1699bc671e59accde01ac9337a59a8a"
+  },
+  {
+    "file": "licenses\\Deno-LICENSE.md",
+    "sha256": "f62497fffecc0852960c8d3e6934b9db86d16396e9b604072e923892cae3a588"
+  },
+  {
+    "file": "licenses\\FFmpeg-LICENSE.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "file": "licenses\\FFmpeg-README.txt",
+    "sha256": "693a04eb542211fceb84169b073578311c0fed751d716ff90806e0818c71e780"
+  },
+  {
+    "file": "licenses\\yt-dlp-LICENSE.txt",
+    "sha256": "a6d45aa407c8b4781a0cdb2631f281d5b61d3c8df3191109cd3c09361af884a6"
+  },
+  {
+    "file": "plugins\\eshma\\yt_dlp_plugins\\extractor\\eshma_instagram.py",
+    "sha256": "2b27f8d017684481efd939cf9583a1a86860dfe98b16af569928fe865f4ab80a"
+  },
+  {
+    "file": "tools\\deno.exe",
+    "sha256": "924397800533d3eb0ed0c889b20ad70e18b970d93acd8135bc043f425e528266"
+  },
+  {
+    "file": "tools\\ffmpeg.exe",
+    "sha256": "ed8f66cb877087a96f5bbb40a2944f0e764f2ad8870d5cb647360d912e62bc07"
+  },
+  {
+    "file": "tools\\ffprobe.exe",
+    "sha256": "df0199f606faa88e9ad192732a7c3987acfb647663534c297772e17730611a08"
+  },
+  {
+    "file": "tools\\yt-dlp.exe",
+    "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c"
+  }
+]

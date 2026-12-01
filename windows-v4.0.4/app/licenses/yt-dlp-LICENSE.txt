@@ -1,0 +1,2 @@
+yt-dlp is released into the public domain under The Unlicense.
+See https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE for full text.

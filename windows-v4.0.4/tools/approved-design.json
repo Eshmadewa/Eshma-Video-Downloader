@@ -1,0 +1,18 @@
+[
+  {
+    "file": "EshmaUI.xaml",
+    "sha256": "c6d2e6cf6c777f94753ce586c8efbee38afa368cfdc1a2f997df212615addb43"
+  },
+  {
+    "file": "EshmaSpear.png",
+    "sha256": "b9115a2207f89e61b4c0de849c02dbb9b13e92dcb9d2e765614a3ae12601ea9a"
+  },
+  {
+    "file": "EshmaSpear.ico",
+    "sha256": "10cd77cb5ed15e286efcb4b93ad684f96bbc18a103ad99a0febd62014bdcf96e"
+  },
+  {
+    "file": "Eshma.ico",
+    "sha256": "10cd77cb5ed15e286efcb4b93ad684f96bbc18a103ad99a0febd62014bdcf96e"
+  }
+]

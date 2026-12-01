@@ -1,0 +1,68 @@
+﻿[
+    {
+        "name":  "instagram-reel",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  1539948,
+        "video":  true,
+        "audio":  true,
+        "height":  1920,
+        "decodeExit":  0
+    },
+    {
+        "name":  "youtube-mp4",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  475990,
+        "video":  true,
+        "audio":  true,
+        "height":  240,
+        "decodeExit":  0
+    },
+    {
+        "name":  "youtube-mp3",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  331053,
+        "video":  false,
+        "audio":  true,
+        "height":  0,
+        "decodeExit":  0
+    },
+    {
+        "name":  "youtube-720p",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  198353,
+        "video":  true,
+        "audio":  true,
+        "height":  720,
+        "decodeExit":  0
+    },
+    {
+        "name":  "youtube-1080p",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  233713,
+        "video":  true,
+        "audio":  true,
+        "height":  1080,
+        "decodeExit":  0
+    },
+    {
+        "name":  "youtube-4k",
+        "exit":  0,
+        "deadlineReached":  false,
+        "passed":  true,
+        "bytes":  543203,
+        "video":  true,
+        "audio":  true,
+        "height":  2160,
+        "decodeExit":  0
+    }
+]

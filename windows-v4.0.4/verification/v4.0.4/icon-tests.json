@@ -1,0 +1,12 @@
+[
+  {
+    "kind": "application",
+    "differentPixels": 0,
+    "passed": true
+  },
+  {
+    "kind": "setup",
+    "differentPixels": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "protectedFiles": 42,
+  "changedProtectedFiles": 0,
+  "design": [
+    {
+      "file": "EshmaUI.xaml",
+      "passed": true
+    },
+    {
+      "file": "EshmaSpear.png",
+      "passed": true
+    },
+    {
+      "file": "EshmaSpear.ico",
+      "passed": true
+    },
+    {
+      "file": "Eshma.ico",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
